@@ -33,3 +33,4 @@ onlyBuiltDependencies:
 
 patchedDependencies:
   novel: patches/novel.patch
+trustLockfile: true
